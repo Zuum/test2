@@ -1,0 +1,11 @@
+node_modules
+dist
+coverage
+.git
+.gitignore
+.idea
+test
+.eslintrc*
+eslint.config.*
+.prettierrc
+npm-debug.log*
